@@ -1037,7 +1037,7 @@
       "System.Threading.Channels/7.0.0": {},
       "FlyDubaiSearchApp.Application/1.0.0": {
         "dependencies": {
-          "FlyDubaiSearchApp.Domain": "1.0.0",
+          "FlyDubaiSearchApp.DomainModel": "1.0.0",
           "MediatR": "13.0.0",
           "Microsoft.AspNetCore.Http.Abstractions": "2.3.0",
           "Microsoft.AspNetCore.Mvc.Abstractions": "2.3.0",
@@ -1051,14 +1051,14 @@
           }
         }
       },
-      "FlyDubaiSearchApp.Domain/1.0.0": {
+      "FlyDubaiSearchApp.DomainModel/1.0.0": {
         "dependencies": {
           "MediatR": "13.0.0",
           "Newtonsoft.Json": "13.0.3",
           "System.IdentityModel.Tokens.Jwt": "8.13.0"
         },
         "runtime": {
-          "FlyDubaiSearchApp.Domain.dll": {
+          "FlyDubaiSearchApp.DomainModel.dll": {
             "assemblyVersion": "1.0.0.0",
             "fileVersion": "1.0.0.0"
           }
@@ -1567,7 +1567,7 @@
       "serviceable": false,
       "sha512": ""
     },
-    "FlyDubaiSearchApp.Domain/1.0.0": {
+    "FlyDubaiSearchApp.DomainModel/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

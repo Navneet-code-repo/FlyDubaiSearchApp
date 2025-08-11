@@ -1,12 +1,7 @@
 ﻿using FlyDubaiSearchApp.Application.Interfaces;
-using FlyDubaiSearchApp.Domain.Entities;
+using FlyDubaiSearchApp.DomainModel.Entities;
 using FlyDubaiSearchApp.Infrastructure.Persistence;
 using Microsoft.EntityFrameworkCore;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace FlyDubaiSearchApp.Infrastructure.Repositories
 {
@@ -19,7 +14,7 @@ namespace FlyDubaiSearchApp.Infrastructure.Repositories
             _context = context;
         }
 
-        public async Task<Reservation> CreateAsync(Reservation reservation, CancellationToken cancellationToken)
+        public async Task<Reservation> CreateReservationAsync(Reservation reservation, CancellationToken cancellationToken)
         {
             _context.Reservations.Add(reservation);
             await _context.SaveChangesAsync(cancellationToken);

@@ -4,7 +4,7 @@ using FlyDubaiSearchApp.Application.Common.Extensions;
 using FlyDubaiSearchApp.Application.Exceptions;
 using FlyDubaiSearchApp.Application.Features.Auth.Responses;
 using FlyDubaiSearchApp.Application.Interfaces;
-using FlyDubaiSearchApp.Domain.Entities;
+using FlyDubaiSearchApp.DomainModel.Entities;
 using MediatR;
 namespace FlyDubaiSearchApp.Application.Features.Auth.Commands
 {
@@ -36,7 +36,7 @@ namespace FlyDubaiSearchApp.Application.Features.Auth.Commands
                         AccessToken = _jwt.GenerateToken(new User { Id = Guid.NewGuid(), Username = request.Username }) // temp token
                     };
 
-                    await _repo.CreateAsync(user);
+                    await _repo.CreateUserAsync(user);
                 }
                 else if (user.Password != request.Password)
                 {
@@ -46,7 +46,7 @@ namespace FlyDubaiSearchApp.Application.Features.Auth.Commands
                 {
                     // 🔁 Existing user: update token
                     user.AccessToken = _jwt.GenerateToken(user);
-                    await _repo.UpdateAsync(user);
+                    await _repo.UpdateTokenAsync(user);
                 }
 
                 return new LoginResponse

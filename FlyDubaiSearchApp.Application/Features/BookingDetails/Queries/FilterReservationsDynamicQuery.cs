@@ -14,7 +14,7 @@ namespace FlyDubaiSearchApp.Application.Features.BookingDetails.Queries
         [Required(ErrorMessage = "Filter key is required")]
         public ReservationFilterKey FilterKey { get; set; }
         public string? FilterValue { get; set; }
-        public string? SortBy { get; set; } 
+        public ReservationSortBy SortOrder { get; set; } 
         public int PageNumber { get; set; } = 1;
         public int PageSize { get; set; } = 10;
 

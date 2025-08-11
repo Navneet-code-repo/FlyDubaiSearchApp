@@ -2969,7 +2969,7 @@
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
-          "FlyDubaiSearchApp.Domain": "1.0.0",
+          "FlyDubaiSearchApp.DomainModel": "1.0.0",
           "MediatR": "13.0.0",
           "Microsoft.AspNetCore.Http.Abstractions": "2.3.0",
           "Microsoft.AspNetCore.Mvc.Abstractions": "2.3.0",
@@ -2983,7 +2983,7 @@
           "bin/placeholder/FlyDubaiSearchApp.Application.dll": {}
         }
       },
-      "FlyDubaiSearchApp.Domain/1.0.0": {
+      "FlyDubaiSearchApp.DomainModel/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
@@ -2992,10 +2992,10 @@
           "System.IdentityModel.Tokens.Jwt": "8.13.0"
         },
         "compile": {
-          "bin/placeholder/FlyDubaiSearchApp.Domain.dll": {}
+          "bin/placeholder/FlyDubaiSearchApp.DomainModel.dll": {}
         },
         "runtime": {
-          "bin/placeholder/FlyDubaiSearchApp.Domain.dll": {}
+          "bin/placeholder/FlyDubaiSearchApp.DomainModel.dll": {}
         }
       },
       "FlyDubaiSearchApp.Infrastructure/1.0.0": {
@@ -8499,10 +8499,10 @@
       "path": "../FlyDubaiSearchApp.Application/FlyDubaiSearchApp.Application.csproj",
       "msbuildProject": "../FlyDubaiSearchApp.Application/FlyDubaiSearchApp.Application.csproj"
     },
-    "FlyDubaiSearchApp.Domain/1.0.0": {
+    "FlyDubaiSearchApp.DomainModel/1.0.0": {
       "type": "project",
-      "path": "../FlyDubaiSearchApp.Domain/FlyDubaiSearchApp.Domain.csproj",
-      "msbuildProject": "../FlyDubaiSearchApp.Domain/FlyDubaiSearchApp.Domain.csproj"
+      "path": "../FlyDubaiSearchApp.Domain/FlyDubaiSearchApp.DomainModel.csproj",
+      "msbuildProject": "../FlyDubaiSearchApp.Domain/FlyDubaiSearchApp.DomainModel.csproj"
     },
     "FlyDubaiSearchApp.Infrastructure/1.0.0": {
       "type": "project",

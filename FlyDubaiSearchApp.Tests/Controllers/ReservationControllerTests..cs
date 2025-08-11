@@ -1,12 +1,8 @@
 ﻿using FlyDubaiSearchApp.API.Controllers;
-using FlyDubaiSearchApp.Application.Common.Enum;
-using FlyDubaiSearchApp.Application.Common.Extensions;
-using FlyDubaiSearchApp.Application.Common.Responses;
 using FlyDubaiSearchApp.Application.Features.BookingDetails;
 using FlyDubaiSearchApp.Application.Features.BookingDetails.Queries;
 using FlyDubaiSearchApp.Application.Features.BookingDetails.Responses;
 using MediatR;
-using Microsoft.AspNetCore.Http.HttpResults;
 using Microsoft.AspNetCore.Mvc;
 using Moq;
 
@@ -31,7 +27,7 @@ namespace FlyDubaiSearchApp.Tests.Controllers
             {
                 FilterKey = ReservationFilterKey.HotelName,
                 FilterValue = "ITC",
-                SortBy = "",
+                SortOrder = ReservationSortBy.DESC,
                 PageNumber = 1,
                 PageSize = 10
             };

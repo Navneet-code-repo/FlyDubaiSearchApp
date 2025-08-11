@@ -3,7 +3,7 @@ using FlyDubaiSearchApp.Application.Common.Extensions;
 using FlyDubaiSearchApp.Application.Exceptions;
 using FlyDubaiSearchApp.Application.Features.BookingDetails.Responses;
 using FlyDubaiSearchApp.Application.Interfaces;
-using FlyDubaiSearchApp.Domain.Entities;
+using FlyDubaiSearchApp.DomainModel.Entities;
 using MediatR;
 using Microsoft.AspNetCore.Http;
 using System.Security.Claims;
@@ -52,7 +52,7 @@ namespace FlyDubaiSearchApp.Application.Features.BookingDetails.Queries
                     else
                     {
                         // No filter value — sort by hotel name in requested direction
-                        filtered = request.SortBy?.ToLower() == "desc"
+                        filtered = request.SortOrder == ReservationSortBy.DESC
                             ? filtered.OrderByDescending(r => r.HotelName ?? string.Empty)
                             : filtered.OrderBy(r => r.HotelName ?? string.Empty);
                     }
@@ -63,7 +63,7 @@ namespace FlyDubaiSearchApp.Application.Features.BookingDetails.Queries
                     if (string.IsNullOrWhiteSpace(request.FilterValue))
                     {
                         // No filter value — sort by booking date in requested direction
-                        filtered = request.SortBy?.ToLower() == "desc"
+                        filtered = request.SortOrder == ReservationSortBy.DESC
                             ? filtered.OrderBy(r => r.BookingDate)
                             : filtered.OrderByDescending(r => r.BookingDate);
                     }

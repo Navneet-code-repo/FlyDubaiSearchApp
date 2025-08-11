@@ -3,7 +3,7 @@ using FlyDubaiSearchApp.Application.Common.Extensions;
 using FlyDubaiSearchApp.Application.Exceptions;
 using FlyDubaiSearchApp.Application.Features.BookingDetails.Responses;
 using FlyDubaiSearchApp.Application.Interfaces;
-using FlyDubaiSearchApp.Domain.Entities;
+using FlyDubaiSearchApp.DomainModel.Entities;
 using MediatR;
 using Microsoft.AspNetCore.Http;
 using System.Security.Claims;
@@ -50,7 +50,7 @@ namespace FlyDubaiSearchApp.Application.Features.BookingDetails.Commands
                 UserId = userId
             };
 
-            var savedReservation = await _reservationRepository.CreateAsync(reservation, cancellationToken);
+            var savedReservation = await _reservationRepository.CreateReservationAsync(reservation, cancellationToken);
 
             return new ReservationResponse
             {

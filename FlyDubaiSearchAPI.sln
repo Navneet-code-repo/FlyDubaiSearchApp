@@ -7,7 +7,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlyDubaiSearchApp.API", "Fl
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlyDubaiSearchApp.Application", "FlyDubaiSearchApp.Application\FlyDubaiSearchApp.Application.csproj", "{CF5C42BC-BCD1-4A60-AAFB-C37598BD3FB0}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlyDubaiSearchApp.Domain", "FlyDubaiSearchApp.Domain\FlyDubaiSearchApp.Domain.csproj", "{44F3D0B6-1743-4FBE-AA95-14F94693CA7A}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlyDubaiSearchApp.DomainModel", "FlyDubaiSearchApp.Domain\FlyDubaiSearchApp.DomainModel.csproj", "{44F3D0B6-1743-4FBE-AA95-14F94693CA7A}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlyDubaiSearchApp.Infrastructure", "FlyDubaiSearchApp.Infrastructure\FlyDubaiSearchApp.Infrastructure.csproj", "{BDA752D6-4AF0-4102-941C-4EC442195E3E}"
 EndProject

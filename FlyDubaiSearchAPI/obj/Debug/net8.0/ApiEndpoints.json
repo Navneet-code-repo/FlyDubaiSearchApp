@@ -50,7 +50,7 @@
         "IsRequired": false
       },
       {
-        "Name": "SortBy",
+        "Name": "SortOrder",
         "Type": "System.String",
         "IsRequired": false
       },

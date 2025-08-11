@@ -1,0 +1,46 @@
+2025-08-11 20:06:52 [Information] Executed DbCommand ("75"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT COUNT(*) FROM \"sqlite_master\" WHERE \"type\" = 'table' AND \"rootpage\" IS NOT NULL;"
+2025-08-11 20:06:52 [Information] User profile is available. Using '"C:\Users\vivek\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-11 20:06:53 [Information] Now listening on: "https://localhost:51028"
+2025-08-11 20:06:53 [Information] Now listening on: "http://localhost:51029"
+2025-08-11 20:06:53 [Information] Application started. Press Ctrl+C to shut down.
+2025-08-11 20:06:53 [Information] Hosting environment: "Development"
+2025-08-11 20:06:53 [Information] Content root path: "C:\Users\vivek\Documents\FlyDubai_UseCase\FlyDubaiSearchAPI\FlyDubaiSearchAPI"
+2025-08-11 20:06:59 [Information] Request starting "HTTP/2" "GET" "https"://"localhost:51028""""/_framework/aspnetcore-browser-refresh.js""" - null null
+2025-08-11 20:06:59 [Information] Request starting "HTTP/2" "GET" "https"://"localhost:51028""""/_vs/browserLink""" - null null
+2025-08-11 20:07:00 [Information] Request finished "HTTP/2" "GET" "https"://"localhost:51028""""/_framework/aspnetcore-browser-refresh.js""" - 200 16527 "application/javascript; charset=utf-8" 72.8137ms
+2025-08-11 20:07:00 [Information] Request finished "HTTP/2" "GET" "https"://"localhost:51028""""/_vs/browserLink""" - 200 null "text/javascript; charset=UTF-8" 283.4773ms
+2025-08-11 20:07:00 [Information] Request starting "HTTP/2" "GET" "https"://"localhost:51028""""/swagger/v1/swagger.json""" - null null
+2025-08-11 20:07:00 [Information] Request finished "HTTP/2" "GET" "https"://"localhost:51028""""/swagger/v1/swagger.json""" - 200 null "application/json;charset=utf-8" 117.1539ms
+2025-08-11 20:08:53 [Information] Request starting "HTTP/2" "POST" "https"://"localhost:51028""""/api/Auth/Login""" - "application/json" 62
+2025-08-11 20:08:53 [Information] Executing endpoint '"FlyDubaiSearchApp.API.Controllers.AuthController.Login (FlyDubaiSearchApp.API)"'
+2025-08-11 20:08:53 [Information] Route matched with "{action = \"Login\", controller = \"Auth\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(FlyDubaiSearchApp.Application.Features.Auth.Commands.LoginRequest)" on controller "FlyDubaiSearchApp.API.Controllers.AuthController" ("FlyDubaiSearchApp.API").
+2025-08-11 20:08:53 [Warning] You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2025-08-11 20:08:54 [Information] Executed DbCommand ("25"ms) [Parameters=["@__username_0='?' (Size = 15)"], CommandType='Text', CommandTimeout='30']"
+""SELECT \"u\".\"Id\", \"u\".\"AccessToken\", \"u\".\"Password\", \"u\".\"Username\"
+FROM \"Users\" AS \"u\"
+WHERE \"u\".\"Username\" = @__username_0
+LIMIT 1"
+2025-08-11 20:08:54 [Information] Executed DbCommand ("1"ms) [Parameters=["@p3='?' (DbType = Guid), @p0='?' (Size = 408), @p1='?' (Size = 9), @p2='?' (Size = 15)"], CommandType='Text', CommandTimeout='30']"
+""UPDATE \"Users\" SET \"AccessToken\" = @p0, \"Password\" = @p1, \"Username\" = @p2
+WHERE \"Id\" = @p3
+RETURNING 1;"
+2025-08-11 20:08:54 [Information] Executing "OkObjectResult", writing value of type '"FlyDubaiSearchApp.Application.Common.Responses.ApiResponse"'.
+2025-08-11 20:08:54 [Information] Executed action "FlyDubaiSearchApp.API.Controllers.AuthController.Login (FlyDubaiSearchApp.API)" in 1294.1114ms
+2025-08-11 20:08:54 [Information] Executed endpoint '"FlyDubaiSearchApp.API.Controllers.AuthController.Login (FlyDubaiSearchApp.API)"'
+2025-08-11 20:08:54 [Information] HTTP "POST" "/api/Auth/Login" responded 200 in 1598.3439 ms
+2025-08-11 20:08:54 [Information] Request finished "HTTP/2" "POST" "https"://"localhost:51028""""/api/Auth/Login""" - 200 null "application/json; charset=utf-8" 1666.9805ms
+2025-08-11 20:09:49 [Information] Request starting "HTTP/2" "GET" "https"://"localhost:51028""""/api/Reservation/GetReservationHistory""" - null null
+2025-08-11 20:09:49 [Information] Incoming Request: { Method: "GET", Path: PathString { Value: "/api/Reservation/GetReservationHistory", HasValue: True }, Body: "" }
+2025-08-11 20:09:49 [Information] Executing endpoint '"FlyDubaiSearchApp.API.Controllers.ReservationController.GetReservationHistory (FlyDubaiSearchApp.API)"'
+2025-08-11 20:09:49 [Information] Route matched with "{action = \"GetReservationHistory\", controller = \"Reservation\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetReservationHistory()" on controller "FlyDubaiSearchApp.API.Controllers.ReservationController" ("FlyDubaiSearchApp.API").
+2025-08-11 20:09:49 [Information] Executed DbCommand ("0"ms) [Parameters=["@__userId_0='?' (DbType = Guid)"], CommandType='Text', CommandTimeout='30']"
+""SELECT \"r\".\"Id\", \"r\".\"Age\", \"r\".\"BookingDate\", \"r\".\"CheckinDate\", \"r\".\"CheckoutDate\", \"r\".\"Email\", \"r\".\"GuestName\", \"r\".\"HotelName\", \"r\".\"PhoneNumber\", \"r\".\"UserId\"
+FROM \"Reservations\" AS \"r\"
+WHERE \"r\".\"UserId\" = @__userId_0"
+2025-08-11 20:09:49 [Information] Executing "OkObjectResult", writing value of type '"FlyDubaiSearchApp.Application.Common.Responses.ApiResponse"'.
+2025-08-11 20:09:49 [Information] Executed action "FlyDubaiSearchApp.API.Controllers.ReservationController.GetReservationHistory (FlyDubaiSearchApp.API)" in 187.7727ms
+2025-08-11 20:09:49 [Information] Executed endpoint '"FlyDubaiSearchApp.API.Controllers.ReservationController.GetReservationHistory (FlyDubaiSearchApp.API)"'
+2025-08-11 20:09:49 [Information] Outgoing Response: { StatusCode: 200, Body: "{\"statusCode\":200,\"message\":\"Request completed successfully.\",\"responseException\":null,\"result\":[{\"id\":\"d3d1d6bf-3869-44a0-a14f-0a0697380919\",\"guestName\":\"Navneet\",\"hotelName\":\"Accor\",\"email\":\"navneet@gmail.com\",\"phoneNumber\":\"999933333\",\"age\":20,\"checkinDate\":\"2025-08-09T09:10:15.018\",\"checkoutDate\":\"2025-08-15T09:10:15.018\",\"bookingDate\":\"2025-08-09T09:11:20.7773669\"},{\"id\":\"35fdb60d-3833-4d0d-a7da-91570e8d89fb\",\"guestName\":\"Nivu\",\"hotelName\":\"Grand\",\"email\":\"nivu100@gmail.com\",\"phoneNumber\":\"989785764\",\"age\":18,\"checkinDate\":\"2025-08-09T12:36:40.338\",\"checkoutDate\":\"2025-08-12T12:36:40.338\",\"bookingDate\":\"2025-08-09T12:37:35.588819\"},{\"id\":\"9a1af6e9-bea7-49f2-b35f-478f737f6a25\",\"guestName\":\"Binni\",\"hotelName\":\"Accor\",\"email\":\"user@gmail.com\",\"phoneNumber\":\"2334772944\",\"age\":10,\"checkinDate\":\"2025-08-10T00:00:00\",\"checkoutDate\":\"2025-08-12T00:00:00\",\"bookingDate\":\"2025-08-10T11:58:09.8305678\"},{\"id\":\"a4bb34b8-ab98-4501-8a69-907c31757dda\",\"guestName\":\"Vivek\",\"hotelName\":\"Marriott\",\"email\":\"vivek@gmail.com\",\"phoneNumber\":\"9002356789\",\"age\":32,\"checkinDate\":\"2025-08-11T00:00:00\",\"checkoutDate\":\"2025-08-15T00:00:00\",\"bookingDate\":\"2025-08-11T00:00:00\"}]}" }
+2025-08-11 20:09:49 [Information] HTTP "GET" "/api/Reservation/GetReservationHistory" responded 200 in 342.5447 ms
+2025-08-11 20:09:49 [Information] Request finished "HTTP/2" "GET" "https"://"localhost:51028""""/api/Reservation/GetReservationHistory""" - 200 null "application/json; charset=utf-8" 400.7272ms

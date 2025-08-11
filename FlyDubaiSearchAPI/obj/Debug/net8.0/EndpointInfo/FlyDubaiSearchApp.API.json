@@ -93,9 +93,13 @@
             }
           },
           {
-            "name": "SortBy",
+            "name": "SortOrder",
             "in": "query",
             "schema": {
+              "enum": [
+                "DESC",
+                "Asc"
+              ],
               "type": "string"
             }
           },

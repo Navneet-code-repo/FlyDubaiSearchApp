@@ -16,7 +16,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\FlyDubaiSearchApp.Domain\FlyDubaiSearchApp.Domain.csproj" />
+    <ProjectReference Include="..\FlyDubaiSearchApp.Domain\FlyDubaiSearchApp.DomainModel.csproj" />
   </ItemGroup>
 
 </Project>

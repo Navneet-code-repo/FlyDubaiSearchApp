@@ -1,0 +1,13 @@
+C:\Users\vivek\Documents\FlyDubai_UseCase\FlyDubaiSearchAPI\FlyDubaiSearchApp.Domain\bin\Debug\net8.0\FlyDubaiSearchApp.DomainModel.deps.json
+C:\Users\vivek\Documents\FlyDubai_UseCase\FlyDubaiSearchAPI\FlyDubaiSearchApp.Domain\bin\Debug\net8.0\FlyDubaiSearchApp.DomainModel.dll
+C:\Users\vivek\Documents\FlyDubai_UseCase\FlyDubaiSearchAPI\FlyDubaiSearchApp.Domain\bin\Debug\net8.0\FlyDubaiSearchApp.DomainModel.pdb
+C:\Users\vivek\Documents\FlyDubai_UseCase\FlyDubaiSearchAPI\FlyDubaiSearchApp.Domain\obj\Debug\net8.0\FlyDubaiSearchApp.DomainModel.csproj.AssemblyReference.cache
+C:\Users\vivek\Documents\FlyDubai_UseCase\FlyDubaiSearchAPI\FlyDubaiSearchApp.Domain\obj\Debug\net8.0\FlyDubaiSearchApp.DomainModel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vivek\Documents\FlyDubai_UseCase\FlyDubaiSearchAPI\FlyDubaiSearchApp.Domain\obj\Debug\net8.0\FlyDubaiSearchApp.DomainModel.AssemblyInfoInputs.cache
+C:\Users\vivek\Documents\FlyDubai_UseCase\FlyDubaiSearchAPI\FlyDubaiSearchApp.Domain\obj\Debug\net8.0\FlyDubaiSearchApp.DomainModel.AssemblyInfo.cs
+C:\Users\vivek\Documents\FlyDubai_UseCase\FlyDubaiSearchAPI\FlyDubaiSearchApp.Domain\obj\Debug\net8.0\FlyDubaiSearchApp.DomainModel.csproj.CoreCompileInputs.cache
+C:\Users\vivek\Documents\FlyDubai_UseCase\FlyDubaiSearchAPI\FlyDubaiSearchApp.Domain\obj\Debug\net8.0\FlyDubaiSearchApp.DomainModel.sourcelink.json
+C:\Users\vivek\Documents\FlyDubai_UseCase\FlyDubaiSearchAPI\FlyDubaiSearchApp.Domain\obj\Debug\net8.0\FlyDubaiSearchApp.DomainModel.dll
+C:\Users\vivek\Documents\FlyDubai_UseCase\FlyDubaiSearchAPI\FlyDubaiSearchApp.Domain\obj\Debug\net8.0\refint\FlyDubaiSearchApp.DomainModel.dll
+C:\Users\vivek\Documents\FlyDubai_UseCase\FlyDubaiSearchAPI\FlyDubaiSearchApp.Domain\obj\Debug\net8.0\FlyDubaiSearchApp.DomainModel.pdb
+C:\Users\vivek\Documents\FlyDubai_UseCase\FlyDubaiSearchAPI\FlyDubaiSearchApp.Domain\obj\Debug\net8.0\ref\FlyDubaiSearchApp.DomainModel.dll

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FlyDubaiSearchApp.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+31588d5b99c4ddb4cfc3ed6cd0007a0687cc5523")]
 [assembly: System.Reflection.AssemblyProductAttribute("FlyDubaiSearchApp.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FlyDubaiSearchApp.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

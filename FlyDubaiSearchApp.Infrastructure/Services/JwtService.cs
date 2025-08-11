@@ -1,5 +1,5 @@
 ﻿using FlyDubaiSearchApp.Application.Interfaces;
-using FlyDubaiSearchApp.Domain.Entities;
+using FlyDubaiSearchApp.DomainModel.Entities;
 using Microsoft.Extensions.Configuration;
 using Microsoft.IdentityModel.Tokens;
 using System.IdentityModel.Tokens.Jwt;

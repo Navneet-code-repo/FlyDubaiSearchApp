@@ -3,10 +3,6 @@ using System.Text;
 
 namespace FlyDubaiSearchApp.API.Middleware
 {
-
-    
-
-
         public class RequestResponseLoggingMiddleware
         {
             private readonly RequestDelegate _next;

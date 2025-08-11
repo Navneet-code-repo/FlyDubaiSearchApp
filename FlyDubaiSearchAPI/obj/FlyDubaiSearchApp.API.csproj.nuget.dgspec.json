@@ -153,8 +153,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\vivek\\Documents\\FlyDubai_UseCase\\FlyDubaiSearchAPI\\FlyDubaiSearchApp.Domain\\FlyDubaiSearchApp.Domain.csproj": {
-                "projectPath": "C:\\Users\\vivek\\Documents\\FlyDubai_UseCase\\FlyDubaiSearchAPI\\FlyDubaiSearchApp.Domain\\FlyDubaiSearchApp.Domain.csproj"
+              "C:\\Users\\vivek\\Documents\\FlyDubai_UseCase\\FlyDubaiSearchAPI\\FlyDubaiSearchApp.Domain\\FlyDubaiSearchApp.DomainModel.csproj": {
+                "projectPath": "C:\\Users\\vivek\\Documents\\FlyDubai_UseCase\\FlyDubaiSearchAPI\\FlyDubaiSearchApp.Domain\\FlyDubaiSearchApp.DomainModel.csproj"
               }
             }
           }
@@ -216,12 +216,12 @@
         }
       }
     },
-    "C:\\Users\\vivek\\Documents\\FlyDubai_UseCase\\FlyDubaiSearchAPI\\FlyDubaiSearchApp.Domain\\FlyDubaiSearchApp.Domain.csproj": {
+    "C:\\Users\\vivek\\Documents\\FlyDubai_UseCase\\FlyDubaiSearchAPI\\FlyDubaiSearchApp.Domain\\FlyDubaiSearchApp.DomainModel.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\vivek\\Documents\\FlyDubai_UseCase\\FlyDubaiSearchAPI\\FlyDubaiSearchApp.Domain\\FlyDubaiSearchApp.Domain.csproj",
-        "projectName": "FlyDubaiSearchApp.Domain",
-        "projectPath": "C:\\Users\\vivek\\Documents\\FlyDubai_UseCase\\FlyDubaiSearchAPI\\FlyDubaiSearchApp.Domain\\FlyDubaiSearchApp.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\vivek\\Documents\\FlyDubai_UseCase\\FlyDubaiSearchAPI\\FlyDubaiSearchApp.Domain\\FlyDubaiSearchApp.DomainModel.csproj",
+        "projectName": "FlyDubaiSearchApp.DomainModel",
+        "projectPath": "C:\\Users\\vivek\\Documents\\FlyDubai_UseCase\\FlyDubaiSearchAPI\\FlyDubaiSearchApp.Domain\\FlyDubaiSearchApp.DomainModel.csproj",
         "packagesPath": "C:\\Users\\vivek\\.nuget\\packages\\",
         "outputPath": "C:\\Users\\vivek\\Documents\\FlyDubai_UseCase\\FlyDubaiSearchAPI\\FlyDubaiSearchApp.Domain\\obj\\",
         "projectStyle": "PackageReference",
