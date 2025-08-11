@@ -1,0 +1,196 @@
+2025-08-11 00:18:07 [Information] Executed DbCommand ("29"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT COUNT(*) FROM \"sqlite_master\" WHERE \"type\" = 'table' AND \"rootpage\" IS NOT NULL;"
+2025-08-11 00:18:07 [Information] User profile is available. Using '"C:\Users\vivek\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-11 00:18:08 [Information] Now listening on: "https://localhost:51028"
+2025-08-11 00:18:08 [Information] Now listening on: "http://localhost:51029"
+2025-08-11 00:18:08 [Information] Application started. Press Ctrl+C to shut down.
+2025-08-11 00:18:08 [Information] Hosting environment: "Development"
+2025-08-11 00:18:08 [Information] Content root path: "C:\Users\vivek\Documents\FlyDubai_UseCase\FlyDubaiSearchAPI\FlyDubaiSearchAPI"
+2025-08-11 00:18:10 [Information] Request starting "HTTP/2" "GET" "https"://"localhost:51028""""/_framework/aspnetcore-browser-refresh.js""" - null null
+2025-08-11 00:18:10 [Information] Request starting "HTTP/2" "GET" "https"://"localhost:51028""""/_vs/browserLink""" - null null
+2025-08-11 00:18:10 [Information] Request finished "HTTP/2" "GET" "https"://"localhost:51028""""/_framework/aspnetcore-browser-refresh.js""" - 200 16527 "application/javascript; charset=utf-8" 110.5333ms
+2025-08-11 00:18:10 [Information] Request finished "HTTP/2" "GET" "https"://"localhost:51028""""/_vs/browserLink""" - 200 null "text/javascript; charset=UTF-8" 494.8971ms
+2025-08-11 00:18:10 [Information] Request starting "HTTP/2" "GET" "https"://"localhost:51028""""/swagger/v1/swagger.json""" - null null
+2025-08-11 00:18:10 [Information] Request finished "HTTP/2" "GET" "https"://"localhost:51028""""/swagger/v1/swagger.json""" - 200 null "application/json;charset=utf-8" 92.5546ms
+2025-08-11 00:18:24 [Information] Request starting "HTTP/2" "GET" "https"://"localhost:51028""""/api/Reservation/GetReservationHistory""" - null null
+2025-08-11 00:18:24 [Information] Incoming Request: { Method: "GET", Path: PathString { Value: "/api/Reservation/GetReservationHistory", HasValue: True }, Body: "" }
+2025-08-11 00:18:24 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-08-11 00:18:24 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-08-11 00:18:24 [Information] Outgoing Response: { StatusCode: 401, Body: "" }
+2025-08-11 00:18:24 [Information] HTTP "GET" "/api/Reservation/GetReservationHistory" responded 401 in 235.9775 ms
+2025-08-11 00:18:24 [Information] Request finished "HTTP/2" "GET" "https"://"localhost:51028""""/api/Reservation/GetReservationHistory""" - 401 0 null 280.7869ms
+2025-08-11 00:23:55 [Information] Request starting "HTTP/2" "POST" "https"://"localhost:51028""""/api/Auth/Login""" - "application/json" 62
+2025-08-11 00:23:55 [Information] Executing endpoint '"FlyDubaiSearchApp.API.Controllers.AuthController.Login (FlyDubaiSearchApp.API)"'
+2025-08-11 00:23:55 [Information] Route matched with "{action = \"Login\", controller = \"Auth\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(FlyDubaiSearchApp.Application.Features.Auth.Commands.LoginRequest)" on controller "FlyDubaiSearchApp.API.Controllers.AuthController" ("FlyDubaiSearchApp.API").
+2025-08-11 00:23:55 [Warning] You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2025-08-11 00:23:56 [Information] Executed DbCommand ("11"ms) [Parameters=["@__username_0='?' (Size = 15)"], CommandType='Text', CommandTimeout='30']"
+""SELECT \"u\".\"Id\", \"u\".\"AccessToken\", \"u\".\"Password\", \"u\".\"Username\"
+FROM \"Users\" AS \"u\"
+WHERE \"u\".\"Username\" = @__username_0
+LIMIT 1"
+2025-08-11 00:23:56 [Information] Executed DbCommand ("3"ms) [Parameters=["@p3='?' (DbType = Guid), @p0='?' (Size = 408), @p1='?' (Size = 9), @p2='?' (Size = 15)"], CommandType='Text', CommandTimeout='30']"
+""UPDATE \"Users\" SET \"AccessToken\" = @p0, \"Password\" = @p1, \"Username\" = @p2
+WHERE \"Id\" = @p3
+RETURNING 1;"
+2025-08-11 00:23:56 [Information] Executing "OkObjectResult", writing value of type '"FlyDubaiSearchApp.Application.Common.Responses.ApiResponse"'.
+2025-08-11 00:23:56 [Information] Executed action "FlyDubaiSearchApp.API.Controllers.AuthController.Login (FlyDubaiSearchApp.API)" in 1247.8483ms
+2025-08-11 00:23:56 [Information] Executed endpoint '"FlyDubaiSearchApp.API.Controllers.AuthController.Login (FlyDubaiSearchApp.API)"'
+2025-08-11 00:23:56 [Information] HTTP "POST" "/api/Auth/Login" responded 200 in 1332.4504 ms
+2025-08-11 00:23:56 [Information] Request finished "HTTP/2" "POST" "https"://"localhost:51028""""/api/Auth/Login""" - 200 null "application/json; charset=utf-8" 1341.0672ms
+2025-08-11 00:25:48 [Information] Request starting "HTTP/2" "GET" "https"://"localhost:51028""""/api/Reservation/GetReservationHistory""" - null null
+2025-08-11 00:25:48 [Information] Incoming Request: { Method: "GET", Path: PathString { Value: "/api/Reservation/GetReservationHistory", HasValue: True }, Body: "" }
+2025-08-11 00:25:48 [Information] Executing endpoint '"FlyDubaiSearchApp.API.Controllers.ReservationController.GetReservationHistory (FlyDubaiSearchApp.API)"'
+2025-08-11 00:25:48 [Information] Route matched with "{action = \"GetReservationHistory\", controller = \"Reservation\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetReservationHistory()" on controller "FlyDubaiSearchApp.API.Controllers.ReservationController" ("FlyDubaiSearchApp.API").
+2025-08-11 00:25:48 [Information] Executed DbCommand ("0"ms) [Parameters=["@__userId_0='?' (DbType = Guid)"], CommandType='Text', CommandTimeout='30']"
+""SELECT \"r\".\"Id\", \"r\".\"Age\", \"r\".\"BookingDate\", \"r\".\"CheckinDate\", \"r\".\"CheckoutDate\", \"r\".\"Email\", \"r\".\"GuestName\", \"r\".\"HotelName\", \"r\".\"PhoneNumber\", \"r\".\"UserId\"
+FROM \"Reservations\" AS \"r\"
+WHERE \"r\".\"UserId\" = @__userId_0"
+2025-08-11 00:25:52 [Information] Executing "OkObjectResult", writing value of type '"FlyDubaiSearchApp.Application.Common.Responses.ApiResponse"'.
+2025-08-11 00:25:52 [Information] Executed action "FlyDubaiSearchApp.API.Controllers.ReservationController.GetReservationHistory (FlyDubaiSearchApp.API)" in 4337.6657ms
+2025-08-11 00:25:52 [Information] Executed endpoint '"FlyDubaiSearchApp.API.Controllers.ReservationController.GetReservationHistory (FlyDubaiSearchApp.API)"'
+2025-08-11 00:25:52 [Information] Outgoing Response: { StatusCode: 200, Body: "{\"statusCode\":200,\"message\":\"Request completed successfully.\",\"responseException\":null,\"result\":[{\"id\":\"d3d1d6bf-3869-44a0-a14f-0a0697380919\",\"guestName\":\"Navneet\",\"hotelName\":\"Accor\",\"email\":\"navneet@gmail.com\",\"phoneNumber\":\"999933333\",\"age\":20,\"checkinDate\":\"2025-08-09T09:10:15.018\",\"checkoutDate\":\"2025-08-15T09:10:15.018\",\"bookingDate\":\"2025-08-09T09:11:20.7773669\"},{\"id\":\"35fdb60d-3833-4d0d-a7da-91570e8d89fb\",\"guestName\":\"Nivu\",\"hotelName\":\"Grand\",\"email\":\"nivu100@gmail.com\",\"phoneNumber\":\"989785764\",\"age\":18,\"checkinDate\":\"2025-08-09T12:36:40.338\",\"checkoutDate\":\"2025-08-12T12:36:40.338\",\"bookingDate\":\"2025-08-09T12:37:35.588819\"},{\"id\":\"9a1af6e9-bea7-49f2-b35f-478f737f6a25\",\"guestName\":\"Binni\",\"hotelName\":\"Accor\",\"email\":\"user@gmail.com\",\"phoneNumber\":\"2334772944\",\"age\":10,\"checkinDate\":\"2025-08-10T00:00:00\",\"checkoutDate\":\"2025-08-12T00:00:00\",\"bookingDate\":\"2025-08-10T11:58:09.8305678\"}]}" }
+2025-08-11 00:25:52 [Information] HTTP "GET" "/api/Reservation/GetReservationHistory" responded 200 in 4446.0139 ms
+2025-08-11 00:25:52 [Information] Request finished "HTTP/2" "GET" "https"://"localhost:51028""""/api/Reservation/GetReservationHistory""" - 200 null "application/json; charset=utf-8" 4459.8264ms
+2025-08-11 00:27:06 [Information] Request starting "HTTP/2" "GET" "https"://"localhost:51028""""/api/Reservation/FilterReservation""?FilterKey=BookingDate&FilterValue=2025-08-10" - null null
+2025-08-11 00:27:06 [Information] Incoming Request: { Method: "GET", Path: PathString { Value: "/api/Reservation/FilterReservation", HasValue: True }, Body: "" }
+2025-08-11 00:27:06 [Information] Executing endpoint '"FlyDubaiSearchApp.API.Controllers.ReservationController.FilterReservations (FlyDubaiSearchApp.API)"'
+2025-08-11 00:27:06 [Information] Route matched with "{action = \"FilterReservations\", controller = \"Reservation\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] FilterReservations(FlyDubaiSearchApp.Application.Features.BookingDetails.Queries.FilterReservationsDynamicQuery)" on controller "FlyDubaiSearchApp.API.Controllers.ReservationController" ("FlyDubaiSearchApp.API").
+2025-08-11 00:27:06 [Information] Executed DbCommand ("0"ms) [Parameters=["@__userId_0='?' (DbType = Guid)"], CommandType='Text', CommandTimeout='30']"
+""SELECT \"r\".\"Id\", \"r\".\"Age\", \"r\".\"BookingDate\", \"r\".\"CheckinDate\", \"r\".\"CheckoutDate\", \"r\".\"Email\", \"r\".\"GuestName\", \"r\".\"HotelName\", \"r\".\"PhoneNumber\", \"r\".\"UserId\"
+FROM \"Reservations\" AS \"r\"
+WHERE \"r\".\"UserId\" = @__userId_0"
+2025-08-11 00:27:06 [Information] Executing "OkObjectResult", writing value of type '"FlyDubaiSearchApp.Application.Common.Responses.ApiResponse"'.
+2025-08-11 00:27:06 [Information] Executed action "FlyDubaiSearchApp.API.Controllers.ReservationController.FilterReservations (FlyDubaiSearchApp.API)" in 43.8895ms
+2025-08-11 00:27:06 [Information] Executed endpoint '"FlyDubaiSearchApp.API.Controllers.ReservationController.FilterReservations (FlyDubaiSearchApp.API)"'
+2025-08-11 00:27:06 [Information] Outgoing Response: { StatusCode: 200, Body: "{\"statusCode\":200,\"message\":\"Request completed successfully.\",\"responseException\":null,\"result\":[{\"id\":\"9a1af6e9-bea7-49f2-b35f-478f737f6a25\",\"guestName\":\"Binni\",\"hotelName\":\"Accor\",\"email\":\"user@gmail.com\",\"phoneNumber\":\"2334772944\",\"age\":10,\"checkinDate\":\"2025-08-10T00:00:00\",\"checkoutDate\":\"2025-08-12T00:00:00\",\"bookingDate\":\"2025-08-10T11:58:09.8305678\"}]}" }
+2025-08-11 00:27:06 [Information] HTTP "GET" "/api/Reservation/FilterReservation" responded 200 in 73.9764 ms
+2025-08-11 00:27:06 [Information] Request finished "HTTP/2" "GET" "https"://"localhost:51028""""/api/Reservation/FilterReservation""?FilterKey=BookingDate&FilterValue=2025-08-10" - 200 null "application/json; charset=utf-8" 90.0595ms
+2025-08-11 00:28:16 [Information] Request starting "HTTP/2" "POST" "https"://"localhost:51028""""/api/Auth/Login""" - "application/json" 64
+2025-08-11 00:28:16 [Information] Executing endpoint '"FlyDubaiSearchApp.API.Controllers.AuthController.Login (FlyDubaiSearchApp.API)"'
+2025-08-11 00:28:16 [Information] Route matched with "{action = \"Login\", controller = \"Auth\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(FlyDubaiSearchApp.Application.Features.Auth.Commands.LoginRequest)" on controller "FlyDubaiSearchApp.API.Controllers.AuthController" ("FlyDubaiSearchApp.API").
+2025-08-11 00:28:16 [Information] Executed DbCommand ("0"ms) [Parameters=["@__username_0='?' (Size = 17)"], CommandType='Text', CommandTimeout='30']"
+""SELECT \"u\".\"Id\", \"u\".\"AccessToken\", \"u\".\"Password\", \"u\".\"Username\"
+FROM \"Users\" AS \"u\"
+WHERE \"u\".\"Username\" = @__username_0
+LIMIT 1"
+2025-08-11 00:28:16 [Information] Executed DbCommand ("2"ms) [Parameters=["@p0='?' (DbType = Guid), @p1='?' (Size = 408), @p2='?' (Size = 9), @p3='?' (Size = 17)"], CommandType='Text', CommandTimeout='30']"
+""INSERT INTO \"Users\" (\"Id\", \"AccessToken\", \"Password\", \"Username\")
+VALUES (@p0, @p1, @p2, @p3);"
+2025-08-11 00:28:16 [Information] Executing "OkObjectResult", writing value of type '"FlyDubaiSearchApp.Application.Common.Responses.ApiResponse"'.
+2025-08-11 00:28:16 [Information] Executed action "FlyDubaiSearchApp.API.Controllers.AuthController.Login (FlyDubaiSearchApp.API)" in 91.9789ms
+2025-08-11 00:28:16 [Information] Executed endpoint '"FlyDubaiSearchApp.API.Controllers.AuthController.Login (FlyDubaiSearchApp.API)"'
+2025-08-11 00:28:16 [Information] HTTP "POST" "/api/Auth/Login" responded 200 in 101.8567 ms
+2025-08-11 00:28:16 [Information] Request finished "HTTP/2" "POST" "https"://"localhost:51028""""/api/Auth/Login""" - 200 null "application/json; charset=utf-8" 109.672ms
+2025-08-11 00:28:39 [Information] Request starting "HTTP/2" "GET" "https"://"localhost:51028""""/api/Reservation/FilterReservation""?FilterKey=BookingDate&FilterValue=2025-08-10" - null null
+2025-08-11 00:28:39 [Information] Incoming Request: { Method: "GET", Path: PathString { Value: "/api/Reservation/FilterReservation", HasValue: True }, Body: "" }
+2025-08-11 00:28:39 [Information] Executing endpoint '"FlyDubaiSearchApp.API.Controllers.ReservationController.FilterReservations (FlyDubaiSearchApp.API)"'
+2025-08-11 00:28:39 [Information] Route matched with "{action = \"FilterReservations\", controller = \"Reservation\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] FilterReservations(FlyDubaiSearchApp.Application.Features.BookingDetails.Queries.FilterReservationsDynamicQuery)" on controller "FlyDubaiSearchApp.API.Controllers.ReservationController" ("FlyDubaiSearchApp.API").
+2025-08-11 00:28:39 [Information] Executed DbCommand ("0"ms) [Parameters=["@__userId_0='?' (DbType = Guid)"], CommandType='Text', CommandTimeout='30']"
+""SELECT \"r\".\"Id\", \"r\".\"Age\", \"r\".\"BookingDate\", \"r\".\"CheckinDate\", \"r\".\"CheckoutDate\", \"r\".\"Email\", \"r\".\"GuestName\", \"r\".\"HotelName\", \"r\".\"PhoneNumber\", \"r\".\"UserId\"
+FROM \"Reservations\" AS \"r\"
+WHERE \"r\".\"UserId\" = @__userId_0"
+2025-08-11 00:28:39 [Information] Executing "OkObjectResult", writing value of type '"FlyDubaiSearchApp.Application.Common.Responses.ApiResponse"'.
+2025-08-11 00:28:39 [Information] Executed action "FlyDubaiSearchApp.API.Controllers.ReservationController.FilterReservations (FlyDubaiSearchApp.API)" in 6.0754ms
+2025-08-11 00:28:39 [Information] Executed endpoint '"FlyDubaiSearchApp.API.Controllers.ReservationController.FilterReservations (FlyDubaiSearchApp.API)"'
+2025-08-11 00:28:39 [Information] Outgoing Response: { StatusCode: 200, Body: "{\"statusCode\":200,\"message\":\"Request completed successfully.\",\"responseException\":null,\"result\":[{\"id\":\"9a1af6e9-bea7-49f2-b35f-478f737f6a25\",\"guestName\":\"Binni\",\"hotelName\":\"Accor\",\"email\":\"user@gmail.com\",\"phoneNumber\":\"2334772944\",\"age\":10,\"checkinDate\":\"2025-08-10T00:00:00\",\"checkoutDate\":\"2025-08-12T00:00:00\",\"bookingDate\":\"2025-08-10T11:58:09.8305678\"}]}" }
+2025-08-11 00:28:39 [Information] HTTP "GET" "/api/Reservation/FilterReservation" responded 200 in 33.1317 ms
+2025-08-11 00:28:39 [Information] Request finished "HTTP/2" "GET" "https"://"localhost:51028""""/api/Reservation/FilterReservation""?FilterKey=BookingDate&FilterValue=2025-08-10" - 200 null "application/json; charset=utf-8" 34.3379ms
+2025-08-11 00:30:02 [Information] Request starting "HTTP/2" "GET" "https"://"localhost:51028""""/api/Reservation/FilterReservation""?FilterKey=BookingDate&FilterValue=2025-08-10" - null null
+2025-08-11 00:30:02 [Information] Incoming Request: { Method: "GET", Path: PathString { Value: "/api/Reservation/FilterReservation", HasValue: True }, Body: "" }
+2025-08-11 00:30:02 [Information] Executing endpoint '"FlyDubaiSearchApp.API.Controllers.ReservationController.FilterReservations (FlyDubaiSearchApp.API)"'
+2025-08-11 00:30:02 [Information] Route matched with "{action = \"FilterReservations\", controller = \"Reservation\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] FilterReservations(FlyDubaiSearchApp.Application.Features.BookingDetails.Queries.FilterReservationsDynamicQuery)" on controller "FlyDubaiSearchApp.API.Controllers.ReservationController" ("FlyDubaiSearchApp.API").
+2025-08-11 00:30:02 [Information] Executed DbCommand ("0"ms) [Parameters=["@__userId_0='?' (DbType = Guid)"], CommandType='Text', CommandTimeout='30']"
+""SELECT \"r\".\"Id\", \"r\".\"Age\", \"r\".\"BookingDate\", \"r\".\"CheckinDate\", \"r\".\"CheckoutDate\", \"r\".\"Email\", \"r\".\"GuestName\", \"r\".\"HotelName\", \"r\".\"PhoneNumber\", \"r\".\"UserId\"
+FROM \"Reservations\" AS \"r\"
+WHERE \"r\".\"UserId\" = @__userId_0"
+2025-08-11 00:30:02 [Information] The requested resource was not found.
+2025-08-11 00:30:02 [Information] Executing "NotFoundObjectResult", writing value of type '"<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-08-11 00:30:02 [Information] Executed action "FlyDubaiSearchApp.API.Controllers.ReservationController.FilterReservations (FlyDubaiSearchApp.API)" in 21.1916ms
+2025-08-11 00:30:02 [Information] Executed endpoint '"FlyDubaiSearchApp.API.Controllers.ReservationController.FilterReservations (FlyDubaiSearchApp.API)"'
+2025-08-11 00:30:02 [Information] Outgoing Response: { StatusCode: 404, Body: "{\"message\":\"The requested resource was not found.\"}" }
+2025-08-11 00:30:02 [Information] HTTP "GET" "/api/Reservation/FilterReservation" responded 404 in 26.0637 ms
+2025-08-11 00:30:02 [Information] Request finished "HTTP/2" "GET" "https"://"localhost:51028""""/api/Reservation/FilterReservation""?FilterKey=BookingDate&FilterValue=2025-08-10" - 404 null "application/json; charset=utf-8" 34.1987ms
+2025-08-11 00:30:11 [Information] Request starting "HTTP/2" "GET" "https"://"localhost:51028""""/api/Reservation/GetReservationHistory""" - null null
+2025-08-11 00:30:11 [Information] Incoming Request: { Method: "GET", Path: PathString { Value: "/api/Reservation/GetReservationHistory", HasValue: True }, Body: "" }
+2025-08-11 00:30:11 [Information] Executing endpoint '"FlyDubaiSearchApp.API.Controllers.ReservationController.GetReservationHistory (FlyDubaiSearchApp.API)"'
+2025-08-11 00:30:11 [Information] Route matched with "{action = \"GetReservationHistory\", controller = \"Reservation\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetReservationHistory()" on controller "FlyDubaiSearchApp.API.Controllers.ReservationController" ("FlyDubaiSearchApp.API").
+2025-08-11 00:30:11 [Information] Executed DbCommand ("0"ms) [Parameters=["@__userId_0='?' (DbType = Guid)"], CommandType='Text', CommandTimeout='30']"
+""SELECT \"r\".\"Id\", \"r\".\"Age\", \"r\".\"BookingDate\", \"r\".\"CheckinDate\", \"r\".\"CheckoutDate\", \"r\".\"Email\", \"r\".\"GuestName\", \"r\".\"HotelName\", \"r\".\"PhoneNumber\", \"r\".\"UserId\"
+FROM \"Reservations\" AS \"r\"
+WHERE \"r\".\"UserId\" = @__userId_0"
+2025-08-11 00:30:14 [Information] The requested resource was not found.
+2025-08-11 00:30:14 [Information] Executing "NotFoundObjectResult", writing value of type '"<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-08-11 00:30:14 [Information] Executed action "FlyDubaiSearchApp.API.Controllers.ReservationController.GetReservationHistory (FlyDubaiSearchApp.API)" in 2601.9551ms
+2025-08-11 00:30:14 [Information] Executed endpoint '"FlyDubaiSearchApp.API.Controllers.ReservationController.GetReservationHistory (FlyDubaiSearchApp.API)"'
+2025-08-11 00:30:14 [Information] Outgoing Response: { StatusCode: 404, Body: "{\"message\":\"The requested resource was not found.\"}" }
+2025-08-11 00:30:14 [Information] HTTP "GET" "/api/Reservation/GetReservationHistory" responded 404 in 2603.2060 ms
+2025-08-11 00:30:14 [Information] Request finished "HTTP/2" "GET" "https"://"localhost:51028""""/api/Reservation/GetReservationHistory""" - 404 null "application/json; charset=utf-8" 2604.3288ms
+2025-08-11 00:32:10 [Information] Request starting "HTTP/2" "POST" "https"://"localhost:51028""""/api/Reservation/AddReservation""" - "application/json" 202
+2025-08-11 00:32:10 [Information] Incoming Request: { Method: "POST", Path: PathString { Value: "/api/Reservation/AddReservation", HasValue: True }, Body: "{
+  \"guestName\": \"Navneet Gupta\",
+  \"email\": \"Navi@gmail.com\",
+  \"phoneNumber\": \"8208939117\",
+  \"hotelName\": \"Mahindra Club\",
+  \"checkinDate\": \"2025-08-10\",
+  \"checkoutDate\": \"2025-08-15\",
+  \"age\": 30
+}" }
+2025-08-11 00:32:10 [Information] Executing endpoint '"FlyDubaiSearchApp.API.Controllers.ReservationController.CreateReservation (FlyDubaiSearchApp.API)"'
+2025-08-11 00:32:10 [Information] Route matched with "{action = \"CreateReservation\", controller = \"Reservation\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateReservation(FlyDubaiSearchApp.Application.Features.BookingDetails.Commands.ReservationCommand)" on controller "FlyDubaiSearchApp.API.Controllers.ReservationController" ("FlyDubaiSearchApp.API").
+2025-08-11 00:32:10 [Information] Executing "BadRequestObjectResult", writing value of type '"Microsoft.AspNetCore.Mvc.ValidationProblemDetails"'.
+2025-08-11 00:32:10 [Information] Executed action "FlyDubaiSearchApp.API.Controllers.ReservationController.CreateReservation (FlyDubaiSearchApp.API)" in 83.1043ms
+2025-08-11 00:32:10 [Information] Executed endpoint '"FlyDubaiSearchApp.API.Controllers.ReservationController.CreateReservation (FlyDubaiSearchApp.API)"'
+2025-08-11 00:32:10 [Information] Outgoing Response: { StatusCode: 400, Body: "{\"type\":\"https://tools.ietf.org/html/rfc9110#section-15.5.1\",\"title\":\"One or more validation errors occurred.\",\"status\":400,\"errors\":{\"CheckinDate\":[\"Date must be today or in the future\"]},\"traceId\":\"00-1c4d7035f3bc7d9ffafe67831441daa3-c1cc23c924ac19a9-00\"}" }
+2025-08-11 00:32:10 [Information] HTTP "POST" "/api/Reservation/AddReservation" responded 400 in 92.4930 ms
+2025-08-11 00:32:10 [Information] Request finished "HTTP/2" "POST" "https"://"localhost:51028""""/api/Reservation/AddReservation""" - 400 null "application/problem+json; charset=utf-8" 100.3158ms
+2025-08-11 00:32:49 [Information] Request starting "HTTP/2" "POST" "https"://"localhost:51028""""/api/Reservation/AddReservation""" - "application/json" 202
+2025-08-11 00:32:49 [Information] Incoming Request: { Method: "POST", Path: PathString { Value: "/api/Reservation/AddReservation", HasValue: True }, Body: "{
+  \"guestName\": \"Navneet Gupta\",
+  \"email\": \"Navi@gmail.com\",
+  \"phoneNumber\": \"8208939117\",
+  \"hotelName\": \"Mahindra Club\",
+  \"checkinDate\": \"2025-08-11\",
+  \"checkoutDate\": \"2025-08-15\",
+  \"age\": 30
+}" }
+2025-08-11 00:32:49 [Information] Executing endpoint '"FlyDubaiSearchApp.API.Controllers.ReservationController.CreateReservation (FlyDubaiSearchApp.API)"'
+2025-08-11 00:32:49 [Information] Route matched with "{action = \"CreateReservation\", controller = \"Reservation\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateReservation(FlyDubaiSearchApp.Application.Features.BookingDetails.Commands.ReservationCommand)" on controller "FlyDubaiSearchApp.API.Controllers.ReservationController" ("FlyDubaiSearchApp.API").
+2025-08-11 00:32:49 [Information] Creating reservation for user: null
+2025-08-11 00:32:49 [Information] Executed DbCommand ("3"ms) [Parameters=["@p0='?' (DbType = Guid), @p1='?' (DbType = Int32), @p2='?' (DbType = DateTime), @p3='?' (DbType = DateTime), @p4='?' (DbType = DateTime), @p5='?' (Size = 14), @p6='?' (Size = 13), @p7='?' (Size = 13), @p8='?' (Size = 10), @p9='?' (DbType = Guid)"], CommandType='Text', CommandTimeout='30']"
+""INSERT INTO \"Reservations\" (\"Id\", \"Age\", \"BookingDate\", \"CheckinDate\", \"CheckoutDate\", \"Email\", \"GuestName\", \"HotelName\", \"PhoneNumber\", \"UserId\")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9);"
+2025-08-11 00:32:49 [Information] Executing "OkObjectResult", writing value of type '"FlyDubaiSearchApp.Application.Common.Responses.ApiResponse"'.
+2025-08-11 00:32:49 [Information] Executed action "FlyDubaiSearchApp.API.Controllers.ReservationController.CreateReservation (FlyDubaiSearchApp.API)" in 91.2004ms
+2025-08-11 00:32:49 [Information] Executed endpoint '"FlyDubaiSearchApp.API.Controllers.ReservationController.CreateReservation (FlyDubaiSearchApp.API)"'
+2025-08-11 00:32:49 [Information] Outgoing Response: { StatusCode: 200, Body: "{\"statusCode\":200,\"message\":\"Request completed successfully.\",\"responseException\":null,\"result\":{\"userId\":\"2f9765d9-ec29-4eae-adef-98d2786e7367\",\"responseStatus\":true,\"responseMessage\":\"Request completed successfully.\"}}" }
+2025-08-11 00:32:49 [Information] HTTP "POST" "/api/Reservation/AddReservation" responded 200 in 101.1285 ms
+2025-08-11 00:32:49 [Information] Request finished "HTTP/2" "POST" "https"://"localhost:51028""""/api/Reservation/AddReservation""" - 200 null "application/json; charset=utf-8" 102.1727ms
+2025-08-11 00:34:02 [Information] Request starting "HTTP/2" "GET" "https"://"localhost:51028""""/api/Reservation/GetReservationHistory""" - null null
+2025-08-11 00:34:02 [Information] Incoming Request: { Method: "GET", Path: PathString { Value: "/api/Reservation/GetReservationHistory", HasValue: True }, Body: "" }
+2025-08-11 00:34:02 [Information] Executing endpoint '"FlyDubaiSearchApp.API.Controllers.ReservationController.GetReservationHistory (FlyDubaiSearchApp.API)"'
+2025-08-11 00:34:02 [Information] Route matched with "{action = \"GetReservationHistory\", controller = \"Reservation\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetReservationHistory()" on controller "FlyDubaiSearchApp.API.Controllers.ReservationController" ("FlyDubaiSearchApp.API").
+2025-08-11 00:34:02 [Information] Executed DbCommand ("0"ms) [Parameters=["@__userId_0='?' (DbType = Guid)"], CommandType='Text', CommandTimeout='30']"
+""SELECT \"r\".\"Id\", \"r\".\"Age\", \"r\".\"BookingDate\", \"r\".\"CheckinDate\", \"r\".\"CheckoutDate\", \"r\".\"Email\", \"r\".\"GuestName\", \"r\".\"HotelName\", \"r\".\"PhoneNumber\", \"r\".\"UserId\"
+FROM \"Reservations\" AS \"r\"
+WHERE \"r\".\"UserId\" = @__userId_0"
+2025-08-11 00:34:03 [Information] Executing "OkObjectResult", writing value of type '"FlyDubaiSearchApp.Application.Common.Responses.ApiResponse"'.
+2025-08-11 00:34:03 [Information] Executed action "FlyDubaiSearchApp.API.Controllers.ReservationController.GetReservationHistory (FlyDubaiSearchApp.API)" in 1891.302ms
+2025-08-11 00:34:03 [Information] Executed endpoint '"FlyDubaiSearchApp.API.Controllers.ReservationController.GetReservationHistory (FlyDubaiSearchApp.API)"'
+2025-08-11 00:34:03 [Information] Outgoing Response: { StatusCode: 200, Body: "{\"statusCode\":200,\"message\":\"Request completed successfully.\",\"responseException\":null,\"result\":[{\"id\":\"6755e925-8551-4e94-aac6-e187f7ea01ff\",\"guestName\":\"Navneet Gupta\",\"hotelName\":\"Mahindra Club\",\"email\":\"Navi@gmail.com\",\"phoneNumber\":\"8208939117\",\"age\":30,\"checkinDate\":\"2025-08-11T00:00:00\",\"checkoutDate\":\"2025-08-15T00:00:00\",\"bookingDate\":\"2025-08-10T19:02:49.8990131\"}]}" }
+2025-08-11 00:34:03 [Information] HTTP "GET" "/api/Reservation/GetReservationHistory" responded 200 in 1917.2467 ms
+2025-08-11 00:34:03 [Information] Request finished "HTTP/2" "GET" "https"://"localhost:51028""""/api/Reservation/GetReservationHistory""" - 200 null "application/json; charset=utf-8" 1923.1403ms
+2025-08-11 00:34:18 [Information] Request starting "HTTP/2" "GET" "https"://"localhost:51028""""/api/Reservation/FilterReservation""?FilterKey=BookingDate&FilterValue=2025-08-10" - null null
+2025-08-11 00:34:18 [Information] Incoming Request: { Method: "GET", Path: PathString { Value: "/api/Reservation/FilterReservation", HasValue: True }, Body: "" }
+2025-08-11 00:34:18 [Information] Executing endpoint '"FlyDubaiSearchApp.API.Controllers.ReservationController.FilterReservations (FlyDubaiSearchApp.API)"'
+2025-08-11 00:34:18 [Information] Route matched with "{action = \"FilterReservations\", controller = \"Reservation\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] FilterReservations(FlyDubaiSearchApp.Application.Features.BookingDetails.Queries.FilterReservationsDynamicQuery)" on controller "FlyDubaiSearchApp.API.Controllers.ReservationController" ("FlyDubaiSearchApp.API").
+2025-08-11 00:34:18 [Information] Executed DbCommand ("0"ms) [Parameters=["@__userId_0='?' (DbType = Guid)"], CommandType='Text', CommandTimeout='30']"
+""SELECT \"r\".\"Id\", \"r\".\"Age\", \"r\".\"BookingDate\", \"r\".\"CheckinDate\", \"r\".\"CheckoutDate\", \"r\".\"Email\", \"r\".\"GuestName\", \"r\".\"HotelName\", \"r\".\"PhoneNumber\", \"r\".\"UserId\"
+FROM \"Reservations\" AS \"r\"
+WHERE \"r\".\"UserId\" = @__userId_0"
+2025-08-11 00:34:18 [Information] Executing "OkObjectResult", writing value of type '"FlyDubaiSearchApp.Application.Common.Responses.ApiResponse"'.
+2025-08-11 00:34:18 [Information] Executed action "FlyDubaiSearchApp.API.Controllers.ReservationController.FilterReservations (FlyDubaiSearchApp.API)" in 4.7015ms
+2025-08-11 00:34:18 [Information] Executed endpoint '"FlyDubaiSearchApp.API.Controllers.ReservationController.FilterReservations (FlyDubaiSearchApp.API)"'
+2025-08-11 00:34:18 [Information] Outgoing Response: { StatusCode: 200, Body: "{\"statusCode\":200,\"message\":\"Request completed successfully.\",\"responseException\":null,\"result\":[{\"id\":\"6755e925-8551-4e94-aac6-e187f7ea01ff\",\"guestName\":\"Navneet Gupta\",\"hotelName\":\"Mahindra Club\",\"email\":\"Navi@gmail.com\",\"phoneNumber\":\"8208939117\",\"age\":30,\"checkinDate\":\"2025-08-11T00:00:00\",\"checkoutDate\":\"2025-08-15T00:00:00\",\"bookingDate\":\"2025-08-10T19:02:49.8990131\"}]}" }
+2025-08-11 00:34:18 [Information] HTTP "GET" "/api/Reservation/FilterReservation" responded 200 in 5.9704 ms
+2025-08-11 00:34:18 [Information] Request finished "HTTP/2" "GET" "https"://"localhost:51028""""/api/Reservation/FilterReservation""?FilterKey=BookingDate&FilterValue=2025-08-10" - 200 null "application/json; charset=utf-8" 6.863ms

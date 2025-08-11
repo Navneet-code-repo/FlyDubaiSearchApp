@@ -1,0 +1,17 @@
+# Normalize all text files to LF line endings
+* text=auto eol=lf
+
+# Treat C# files as text
+*.cs text
+
+# Treat config and JSON files as text
+*.json text
+*.xml text
+*.config text
+
+# Mark binary files
+*.dll binary
+*.exe binary
+*.png binary
+*.jpg binary
+*.db binary

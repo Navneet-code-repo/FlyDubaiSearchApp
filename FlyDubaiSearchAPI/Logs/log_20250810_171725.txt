@@ -1,0 +1,84 @@
+2025-08-10 17:17:26 [Information] Executed DbCommand ("38"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT COUNT(*) FROM \"sqlite_master\" WHERE \"type\" = 'table' AND \"rootpage\" IS NOT NULL;"
+2025-08-10 17:17:26 [Information] User profile is available. Using '"C:\Users\vivek\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-10 17:17:27 [Information] Now listening on: "https://localhost:51028"
+2025-08-10 17:17:27 [Information] Now listening on: "http://localhost:51029"
+2025-08-10 17:17:27 [Information] Application started. Press Ctrl+C to shut down.
+2025-08-10 17:17:27 [Information] Hosting environment: "Development"
+2025-08-10 17:17:27 [Information] Content root path: "C:\Users\vivek\Documents\FlyDubai_UseCase\FlyDubaiSearchAPI\FlyDubaiSearchAPI"
+2025-08-10 17:17:29 [Information] Request starting "HTTP/2" "GET" "https"://"localhost:51028""""/_vs/browserLink""" - null null
+2025-08-10 17:17:29 [Information] Request starting "HTTP/2" "GET" "https"://"localhost:51028""""/_framework/aspnetcore-browser-refresh.js""" - null null
+2025-08-10 17:17:30 [Information] Request finished "HTTP/2" "GET" "https"://"localhost:51028""""/_framework/aspnetcore-browser-refresh.js""" - 200 16527 "application/javascript; charset=utf-8" 157.4781ms
+2025-08-10 17:17:30 [Information] Request finished "HTTP/2" "GET" "https"://"localhost:51028""""/_vs/browserLink""" - 200 null "text/javascript; charset=UTF-8" 1465.1021ms
+2025-08-10 17:17:30 [Information] Request starting "HTTP/2" "GET" "https"://"localhost:51028""""/swagger/v1/swagger.json""" - null null
+2025-08-10 17:17:30 [Information] Request finished "HTTP/2" "GET" "https"://"localhost:51028""""/swagger/v1/swagger.json""" - 200 null "application/json;charset=utf-8" 151.1467ms
+2025-08-10 17:17:54 [Information] Request starting "HTTP/2" "POST" "https"://"localhost:51028""""/api/Auth/Login""" - "application/json" 62
+2025-08-10 17:17:54 [Information] Executing endpoint '"FlyDubaiSearchApp.API.Controllers.AuthController.Login (FlyDubaiSearchApp.API)"'
+2025-08-10 17:17:54 [Information] Route matched with "{action = \"Login\", controller = \"Auth\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(FlyDubaiSearchApp.Application.Features.Auth.Commands.LoginRequest)" on controller "FlyDubaiSearchApp.API.Controllers.AuthController" ("FlyDubaiSearchApp.API").
+2025-08-10 17:17:54 [Warning] You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2025-08-10 17:17:59 [Information] Executed DbCommand ("11"ms) [Parameters=["@__username_0='?' (Size = 15)"], CommandType='Text', CommandTimeout='30']"
+""SELECT \"u\".\"Id\", \"u\".\"AccessToken\", \"u\".\"Password\", \"u\".\"Username\"
+FROM \"Users\" AS \"u\"
+WHERE \"u\".\"Username\" = @__username_0
+LIMIT 1"
+2025-08-10 17:18:00 [Information] Executed DbCommand ("5"ms) [Parameters=["@p3='?' (DbType = Guid), @p0='?' (Size = 408), @p1='?' (Size = 9), @p2='?' (Size = 15)"], CommandType='Text', CommandTimeout='30']"
+""UPDATE \"Users\" SET \"AccessToken\" = @p0, \"Password\" = @p1, \"Username\" = @p2
+WHERE \"Id\" = @p3
+RETURNING 1;"
+2025-08-10 17:18:00 [Information] Executing "OkObjectResult", writing value of type '"FlyDubaiSearchApp.Application.Common.Responses.ApiResponse`1[[FlyDubaiSearchApp.Application.Features.Auth.Responses.LoginResponse, FlyDubaiSearchApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-08-10 17:18:00 [Information] Executed action "FlyDubaiSearchApp.API.Controllers.AuthController.Login (FlyDubaiSearchApp.API)" in 5491.8192ms
+2025-08-10 17:18:00 [Information] Executed endpoint '"FlyDubaiSearchApp.API.Controllers.AuthController.Login (FlyDubaiSearchApp.API)"'
+2025-08-10 17:18:00 [Information] HTTP "POST" "/api/Auth/Login" responded 200 in 5747.9424 ms
+2025-08-10 17:18:00 [Information] Request finished "HTTP/2" "POST" "https"://"localhost:51028""""/api/Auth/Login""" - 200 null "application/json; charset=utf-8" 5809.2163ms
+2025-08-10 17:18:53 [Information] Request starting "HTTP/2" "GET" "https"://"localhost:51028""""/api/Reservation/GetReservationHistory""" - null null
+2025-08-10 17:18:53 [Information] Incoming Request: "GET" "/api/Reservation/GetReservationHistory"
+2025-08-10 17:18:53 [Information] Executing endpoint '"FlyDubaiSearchApp.API.Controllers.ReservationController.GetReservationHistory (FlyDubaiSearchApp.API)"'
+2025-08-10 17:18:53 [Information] Route matched with "{action = \"GetReservationHistory\", controller = \"Reservation\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetReservationHistory()" on controller "FlyDubaiSearchApp.API.Controllers.ReservationController" ("FlyDubaiSearchApp.API").
+2025-08-10 17:19:02 [Information] Executed DbCommand ("0"ms) [Parameters=["@__userId_0='?' (DbType = Guid)"], CommandType='Text', CommandTimeout='30']"
+""SELECT \"r\".\"Id\", \"r\".\"Age\", \"r\".\"BookingDate\", \"r\".\"CheckinDate\", \"r\".\"CheckoutDate\", \"r\".\"Email\", \"r\".\"GuestName\", \"r\".\"HotelName\", \"r\".\"PhoneNumber\", \"r\".\"UserId\"
+FROM \"Reservations\" AS \"r\"
+WHERE \"r\".\"UserId\" = @__userId_0"
+2025-08-10 17:19:08 [Information] Executing "OkObjectResult", writing value of type '"FlyDubaiSearchApp.Application.Common.Responses.ApiResponse`1[[System.Collections.Generic.List`1[[FlyDubaiSearchApp.Application.Features.BookingDetails.Responses.ReservationHistoryDto, FlyDubaiSearchApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-08-10 17:19:22 [Information] Executed action "FlyDubaiSearchApp.API.Controllers.ReservationController.GetReservationHistory (FlyDubaiSearchApp.API)" in 28269.3449ms
+2025-08-10 17:19:22 [Information] Executed endpoint '"FlyDubaiSearchApp.API.Controllers.ReservationController.GetReservationHistory (FlyDubaiSearchApp.API)"'
+2025-08-10 17:19:25 [Information] Response Status Code: 200
+2025-08-10 17:19:29 [Information] HTTP "GET" "/api/Reservation/GetReservationHistory" responded 200 in 36231.6589 ms
+2025-08-10 17:19:29 [Information] Request finished "HTTP/2" "GET" "https"://"localhost:51028""""/api/Reservation/GetReservationHistory""" - 200 null "application/json; charset=utf-8" 36251.3069ms
+2025-08-10 17:21:09 [Information] Request starting "HTTP/2" "POST" "https"://"localhost:51028""""/api/Reservation/AddReservation""" - "application/json" 185
+2025-08-10 17:21:10 [Information] Incoming Request: "POST" "/api/Reservation/AddReservation"
+2025-08-10 17:21:10 [Information] Executing endpoint '"FlyDubaiSearchApp.API.Controllers.ReservationController.CreateReservation (FlyDubaiSearchApp.API)"'
+2025-08-10 17:21:10 [Information] Route matched with "{action = \"CreateReservation\", controller = \"Reservation\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateReservation(FlyDubaiSearchApp.Application.Features.BookingDetails.Commands.ReservationCommand)" on controller "FlyDubaiSearchApp.API.Controllers.ReservationController" ("FlyDubaiSearchApp.API").
+2025-08-10 17:21:10 [Information] Executing "BadRequestObjectResult", writing value of type '"Microsoft.AspNetCore.Mvc.ValidationProblemDetails"'.
+2025-08-10 17:21:10 [Information] Executed action "FlyDubaiSearchApp.API.Controllers.ReservationController.CreateReservation (FlyDubaiSearchApp.API)" in 204.512ms
+2025-08-10 17:21:10 [Information] Executed endpoint '"FlyDubaiSearchApp.API.Controllers.ReservationController.CreateReservation (FlyDubaiSearchApp.API)"'
+2025-08-10 17:21:10 [Information] Response Status Code: 400
+2025-08-10 17:21:10 [Information] HTTP "POST" "/api/Reservation/AddReservation" responded 400 in 241.1838 ms
+2025-08-10 17:21:10 [Information] Request finished "HTTP/2" "POST" "https"://"localhost:51028""""/api/Reservation/AddReservation""" - 400 null "application/problem+json; charset=utf-8" 253.247ms
+2025-08-10 17:21:43 [Information] Request starting "HTTP/2" "POST" "https"://"localhost:51028""""/api/Reservation/AddReservation""" - "application/json" 186
+2025-08-10 17:21:43 [Information] Incoming Request: "POST" "/api/Reservation/AddReservation"
+2025-08-10 17:21:43 [Information] Executing endpoint '"FlyDubaiSearchApp.API.Controllers.ReservationController.CreateReservation (FlyDubaiSearchApp.API)"'
+2025-08-10 17:21:43 [Information] Route matched with "{action = \"CreateReservation\", controller = \"Reservation\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateReservation(FlyDubaiSearchApp.Application.Features.BookingDetails.Commands.ReservationCommand)" on controller "FlyDubaiSearchApp.API.Controllers.ReservationController" ("FlyDubaiSearchApp.API").
+2025-08-10 17:21:43 [Information] Creating reservation for user: null
+2025-08-10 17:21:43 [Information] Executed action "FlyDubaiSearchApp.API.Controllers.ReservationController.CreateReservation (FlyDubaiSearchApp.API)" in 143.4603ms
+2025-08-10 17:21:43 [Information] Executed endpoint '"FlyDubaiSearchApp.API.Controllers.ReservationController.CreateReservation (FlyDubaiSearchApp.API)"'
+2025-08-10 17:21:43 [Error] Handled API exception
+FlyDubaiSearchApp.Application.Exceptions.ApiException: Check out date should be greater than or Equal to Check in Date
+   at FlyDubaiSearchApp.Application.Features.BookingDetails.Commands.ReservationHandler.Handle(ReservationCommand request, CancellationToken cancellationToken) in C:\Users\vivek\Documents\FlyDubai_UseCase\FlyDubaiSearchAPI\FlyDubaiSearchApp.Application\Features\BookingDetails\Commands\ReservationHandler.cs:line 28
+   at FlyDubaiSearchApp.API.Controllers.ReservationController.CreateReservation(ReservationCommand command) in C:\Users\vivek\Documents\FlyDubai_UseCase\FlyDubaiSearchAPI\FlyDubaiSearchAPI\Controllers\ReservationController.cs:line 35
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at FlyDubaiSearchApp.API.Middleware.RequestResponseLoggingMiddleware.Invoke(HttpContext context) in C:\Users\vivek\Documents\FlyDubai_UseCase\FlyDubaiSearchAPI\FlyDubaiSearchAPI\Middleware\RequestResponseLoggingMiddleware.cs:line 27
+   at FlyDubaiSearchApp.API.Middleware.ExceptionHandlerMiddleware.InvokeAsync(HttpContext context) in C:\Users\vivek\Documents\FlyDubai_UseCase\FlyDubaiSearchAPI\FlyDubaiSearchAPI\Middleware\ExceptionHandlerMiddleware.cs:line 20
+2025-08-10 17:21:44 [Information] HTTP "POST" "/api/Reservation/AddReservation" responded 400 in 688.0872 ms
+2025-08-10 17:21:44 [Information] Request finished "HTTP/2" "POST" "https"://"localhost:51028""""/api/Reservation/AddReservation""" - 400 null "application/json" 703.3264ms

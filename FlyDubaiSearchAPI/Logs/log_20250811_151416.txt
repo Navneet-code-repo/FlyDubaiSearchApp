@@ -1,0 +1,14 @@
+2025-08-11 15:14:19 [Information] Executed DbCommand ("33"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT COUNT(*) FROM \"sqlite_master\" WHERE \"type\" = 'table' AND \"rootpage\" IS NOT NULL;"
+2025-08-11 15:14:19 [Information] User profile is available. Using '"C:\Users\vivek\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-11 15:14:20 [Information] Now listening on: "https://localhost:51028"
+2025-08-11 15:14:20 [Information] Now listening on: "http://localhost:51029"
+2025-08-11 15:14:20 [Information] Application started. Press Ctrl+C to shut down.
+2025-08-11 15:14:20 [Information] Hosting environment: "Development"
+2025-08-11 15:14:20 [Information] Content root path: "C:\Users\vivek\Documents\FlyDubai_UseCase\FlyDubaiSearchAPI\FlyDubaiSearchAPI"
+2025-08-11 15:14:22 [Information] Request starting "HTTP/2" "GET" "https"://"localhost:51028""""/_vs/browserLink""" - null null
+2025-08-11 15:14:22 [Information] Request starting "HTTP/2" "GET" "https"://"localhost:51028""""/_framework/aspnetcore-browser-refresh.js""" - null null
+2025-08-11 15:14:22 [Information] Request finished "HTTP/2" "GET" "https"://"localhost:51028""""/_framework/aspnetcore-browser-refresh.js""" - 200 16527 "application/javascript; charset=utf-8" 60.3692ms
+2025-08-11 15:14:22 [Information] Request finished "HTTP/2" "GET" "https"://"localhost:51028""""/_vs/browserLink""" - 200 null "text/javascript; charset=UTF-8" 228.2444ms
+2025-08-11 15:14:22 [Information] Request starting "HTTP/2" "GET" "https"://"localhost:51028""""/swagger/v1/swagger.json""" - null null
+2025-08-11 15:14:22 [Information] Request finished "HTTP/2" "GET" "https"://"localhost:51028""""/swagger/v1/swagger.json""" - 200 null "application/json;charset=utf-8" 89.0923ms
